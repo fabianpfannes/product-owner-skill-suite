@@ -1,0 +1,13 @@
+# Build output (attached to GitHub releases, not committed)
+dist/
+
+# Your filled settings never belong in the repo
+/conventions.md
+product-owner-skill-suite-settings.md
+product-owner-skill-suite-settings/
+product-owner-skill-suite-settings.skill
+.product-owner-skill-suite/
+
+.DS_Store
+__pycache__/
+*.pyc

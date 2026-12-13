@@ -1,0 +1,15 @@
+{
+  "name": "product-owner-skill-suite",
+  "description": "Product Owner Skill Suite: four Claude skills for Product Owners (Epic refiner, story refiner, Miro discovery board builder, Epic synthesizer).",
+  "owner": {
+    "name": "Fabian Pfannes",
+    "url": "https://github.com/fabianpfannes"
+  },
+  "plugins": [
+    {
+      "name": "product-owner-skill-suite",
+      "source": "./plugin",
+      "description": "Epic refiner, story refiner, Miro discovery board builder and Epic synthesizer for Product Owners. Jira required; Confluence, Slack, Miro and Google Drive optional."
+    }
+  ]
+}
