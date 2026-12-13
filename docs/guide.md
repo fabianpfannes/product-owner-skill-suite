@@ -65,7 +65,7 @@ scripts/build.py                  copies shared files, checks everything, builds
 scripts/validate.py               the checks on their own
 examples/acme-bookings/           test kit
 docs/lessons-learned/             why each rule exists (not shipped)
-docs/icon.svg                     source of the plugin's icon (plugin/.claude-plugin/icon.png)
+docs/icon.png, docs/icon.svg      the icon; kept out of plugin/, because Claude's plugin directory refuses images there
 docs/banner.png                   the README's banner, also the repository's social preview
 ```
 

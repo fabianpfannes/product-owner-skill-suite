@@ -2,6 +2,14 @@
 
 All notable changes to this project are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.0.2] - 2026-12-13
+
+The skills themselves are unchanged.
+
+### Changed
+
+- The icon is no longer part of the plugin, because Claude's plugin directory refuses images it can't check. It is now in `docs/`.
+
 ## [1.0.1] - 2026-12-13
 
 The skills themselves are unchanged.
