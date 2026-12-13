@@ -2,6 +2,20 @@
 
 All notable changes to this project are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-13
+
+The skills themselves are unchanged.
+
+### Added
+
+- A privacy policy (`PRIVACY.md`): what the suite reads, writes and keeps.
+- An icon.
+- Links to the guide, support and privacy policy in the plugin's manifest.
+
+### Changed
+
+- The README inside the plugin now explains what you can ask, what the suite reads and writes, where your settings are saved and what to do when something doesn't work.
+
 ## [1.0.0] - 2026-12-13
 
 First public release.

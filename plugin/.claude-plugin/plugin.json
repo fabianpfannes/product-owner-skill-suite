@@ -1,7 +1,7 @@
 {
   "name": "product-owner-skill-suite",
   "displayName": "Product Owner Skill Suite",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Four skills that run a Product Owner's workflow from rough idea to documented Epic across Jira, Confluence, Slack, Miro and Google Drive, with a human approving every write.",
   "author": {
     "name": "Fabian Pfannes",
@@ -10,5 +10,9 @@
   "homepage": "https://github.com/fabianpfannes/product-owner-skill-suite",
   "repository": "https://github.com/fabianpfannes/product-owner-skill-suite",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/fabianpfannes/product-owner-skill-suite/blob/main/docs/guide.md",
+  "supportUrl": "https://github.com/fabianpfannes/product-owner-skill-suite/issues",
+  "privacyPolicyUrl": "https://github.com/fabianpfannes/product-owner-skill-suite/blob/main/PRIVACY.md",
   "keywords": ["product-owner", "jira", "confluence", "miro", "epic", "user-stories", "refinement", "discovery"]
 }

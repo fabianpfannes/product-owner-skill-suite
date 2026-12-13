@@ -65,6 +65,7 @@ scripts/build.py                  copies shared files, checks everything, builds
 scripts/validate.py               the checks on their own
 examples/acme-bookings/           test kit
 docs/lessons-learned/             why each rule exists (not shipped)
+docs/icon.svg                     source of the plugin's icon (plugin/.claude-plugin/icon.png)
 ```
 
 ## What has been tested

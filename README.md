@@ -66,6 +66,8 @@ flowchart LR
 - It runs in your own Claude account and sees only what your connected accounts can see. In Slack that can include your private channels and direct messages, because decisions are often made there.
 - Changes in Jira and Confluence appear under your name, and the history of the issue or page shows what was there before.
 
+Details are in the [privacy policy](PRIVACY.md).
+
 ## Your settings
 
 The first run saves your Jira site, teams and naming as a small skill of your own, `product-owner-skill-suite-settings`. To change something, just say so: "Platform is a serving team, update my settings."
