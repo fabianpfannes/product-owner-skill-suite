@@ -1,3 +1,5 @@
+![Product Owner Skill Suite: a pixel-art superheroine with a raised fist and a check mark on her chest](docs/banner.png)
+
 # Product Owner Skill Suite
 
 **Four Claude skills that run a Product Owner's workflow from rough idea to documented Epic: across Jira, Confluence, Slack, Miro and Google Drive, with a human approving every write.**

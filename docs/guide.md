@@ -66,6 +66,7 @@ scripts/validate.py               the checks on their own
 examples/acme-bookings/           test kit
 docs/lessons-learned/             why each rule exists (not shipped)
 docs/icon.svg                     source of the plugin's icon (plugin/.claude-plugin/icon.png)
+docs/banner.png                   the README's banner, also the repository's social preview
 ```
 
 ## What has been tested
